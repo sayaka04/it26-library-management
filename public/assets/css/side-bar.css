@@ -1,0 +1,40 @@
+
+/* --------------Sidebar-------------- */
+
+/* sidebar minimize and maximize button */
+.sidebar-icon{
+    width: 60px;
+    height: 50px;
+    text-align: center;
+    margin-top: 10px;
+    position: fixed;
+    font-size: 30px;
+    background-color: #bc3a3a;
+    color: white;
+    border-radius: 25%;
+}
+
+/* sidebar page button and etc. */
+#sidebar-wrapper{
+    text-align: center;
+    height: 100%px;
+    width: 15%;
+    color: white;
+    background-color: #942b2b;
+    transition: 0.3s;
+
+}
+
+/* Sidebar body */
+.d-flex{
+    height: 100%;
+    width: 100%;
+    position: fixed;
+}
+
+/* sidebar grouplist /button color */
+.list-group-item{
+    text-align: left;
+    background-color: #942b2b;
+    color: white;
+}

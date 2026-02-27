@@ -1,0 +1,28 @@
+
+.navbar {
+    background-color: #421818; /* Replace #421818 with your custom background color */
+}
+
+.navbar-toggler-icon {
+    border-color: white; /* Change the color of the three-bar button border */
+
+}
+
+.navbar-toggler {
+    border-color: white; /* Change the color of the three-bar button itself */
+    background-color: white;
+}
+
+.collapsed{
+    background-color: white;
+}
+
+.navbar-brand,
+.nav-link,
+.nav-item .nav-link.active {
+    color: white;
+}
+
+.nav-link:hover, .navbar-brand:hover {
+    color: rgb(255, 196, 0);
+}
